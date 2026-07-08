@@ -7,9 +7,83 @@
     <title>Document</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-
 <body>
+    <style>
+        body {
+            font-family: 'Courier Prime', monospace;
+            background-color: #fef08a; 
+        .pixel-font {
+            font-family: 'VT323', monospace;
+        }
+    </style>
+</head>
+<body class="text-red-800 border-red-700">
 
+    <header class="border-b border-red-700 px-6 py-3 flex justify-between items-center bg-[#fef236]">
+        <div class="text-sm font-bold">Home :)</div>
+        <div class="text-sm font-bold text-center hidden md:block">Today's Ingredient: Swiss Chard • Day 263</div>
+        <div class="text-sm font-bold">About Me</div>
+    </header>
+
+    <section class="relative h-[80vh] overflow-hidden bg-[#fffb75] border-b border-red-700">
+        <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=300&q=80" alt="Broccoli" class="absolute -left-10 bottom-10 w-64 h-auto object-contain mix-blend-multiply opacity-90">
+        <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=400&q=80" alt="Tomato" class="absolute left-1/4 top-1/4 w-72 h-auto object-contain mix-blend-multiply">
+        <img src="https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=400&q=80" alt="Avocado" class="absolute left-1/2 -top-10 w-64 h-auto object-contain mix-blend-multiply">
+        <img src="https://images.unsplash.com/photo-1525385312361-ec44693400a2?auto=format&fit=crop&w=300&q=80" alt="Papaya" class="absolute right-10 top-5 w-60 h-auto object-contain mix-blend-multiply">
+        <img src="https://images.unsplash.com/photo-1568584711271-6c929fb49b60?auto=format&fit=crop&w=400&q=80" alt="Cauliflower" class="absolute right-1/4 bottom-0 w-64 h-auto object-contain mix-blend-multiply">
+        <img src="https://images.unsplash.com/photo-1563565035-756020141394?auto=format&fit=crop&w=300&q=80" alt="Bell Pepper" class="absolute right-0 bottom-0 w-64 h-auto object-contain mix-blend-multiply">
+    </section>
+
+    <section class="py-12 text-center border-b border-red-700">
+        <h1 class="pixel-font text-6xl tracking-widest uppercase">Resources</h1>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 border-b border-red-700">
+        <div class="p-8 md:p-16 border-b md:border-b-0 md:border-r border-red-700 flex flex-col justify-center items-center text-center">
+            <h2 class="pixel-font text-5xl mb-8 tracking-wide">ABOUT</h2>
+            <div class="max-w-md text-sm space-y-6 leading-relaxed">
+                <p>Hi, I'm Dean Overfelt. I used to be a card-carrying member of the 'Meat Lovers' Club.' Then, I wondered... what if I tried going vegan? For a year? So I did.</p>
+                <p>It's a mix of recipes, reviews, and a whole lot of 'wait, that's vegan?' moments. I'm hoping to show that eating plant-based is not only possible, but delicious and fun. I'm also hoping to learn a thing or two along the way. Feel free to join me, or just laugh at my culinary misfortunes. Either way, welcome!</p>
+            </div>
+        </div>
+        <div class="p-8 flex flex-col justify-center items-center bg-[#fffb75]">
+            <div class="relative w-64 h-80 mb-6 flex items-center justify-center">
+                <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=300&q=80" alt="Pineapple" class="w-48 object-contain mix-blend-multiply">
+            </div>
+            <a href="mailto:example@domain.com" class="border border-red-700 px-6 py-2 text-xs uppercase tracking-wider hover:bg-red-700 hover:text-yellow-200 transition duration-300">
+                Email me ↗
+            </a>
+        </div>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-3 text-center text-xs border-b border-red-700">
+        <div class="p-6 border-b md:border-b-0 border-red-700"><a href="#" class="underline hover:text-red-500">Eatvegan.com</a></div>
+        <div class="p-6 border-b md:border-b-0 border-r border-l border-red-700"><a href="#" class="underline hover:text-red-500">Veganrecipeforyou.com</a></div>
+        <div class="p-6 border-b md:border-b-0 border-red-700"><a href="#" class="underline hover:text-red-500">Plantbased.com</a></div>
+        
+        <div class="p-6 border-t border-b md:border-b-0 border-red-700"><a href="#" class="underline hover:text-red-500">Millenialvegan.com</a></div>
+        <div class="p-6 border-t border-b md:border-b-0 border-r border-l border-red-700"><a href="#" class="underline hover:text-red-500">Veganrecipeforyou.com</a></div>
+        <div class="p-6 border-t border-b md:border-b-0 border-red-700"><a href="#" class="underline hover:text-red-500">Veganforyou.com</a></div>
+        
+        <div class="p-6 border-t border-red-700"><a href="#" class="underline hover:text-red-500">Veganyum.com</a></div>
+        <div class="p-6 border-t border-r border-l border-red-700"><a href="#" class="underline hover:text-red-500">Easyvegan.com</a></div>
+        <div class="p-6 border-t border-red-700"><a href="#" class="underline hover:text-red-500">Eatvegan.com</a></div>
+    </section>
+
+    <footer class="relative min-h-[50vh] flex flex-col justify-center items-center text-center p-8 overflow-hidden bg-[#fffb75]">
+        <img src="https://images.unsplash.com/photo-1563565035-756020141394?auto=format&fit=crop&w=300&q=80" alt="Red Pepper" class="absolute -left-12 -bottom-10 w-72 h-auto object-contain rotate-12 mix-blend-multiply">
+        
+        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=300&q=80" alt="Mushroom" class="absolute -right-10 -bottom-10 w-72 h-auto object-contain mix-blend-multiply">
+
+        <div class="mb-4">
+            <img src="https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=100&q=80" alt="Small Broccoli" class="w-12 h-12 object-contain mx-auto mix-blend-multiply">
+        </div>
+
+        <div class="pixel-font text-4xl space-y-4 tracking-wide z-10">
+            <div><a href="#" class="hover:underline">About Me</a></div>
+            <div><a href="#" class="hover:underline">TikTok</a></div>
+            <div><a href="#" class="hover:underline">Instagram</a></div>
+        </div>
+    </footer>
 </body>
-
 </html>
